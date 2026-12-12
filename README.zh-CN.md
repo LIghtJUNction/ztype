@@ -1,5 +1,9 @@
 # ztype
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1464717830.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872118667&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 [English](README.md) · [安装与服务](docs/service-installation.md) · [本轮验收](docs/ztty-ui-0.4.2.zh-CN.md) · [历史记录](docs/verification.md)
 
 **基于 zinput 的 Linux 原生输入法。** Ztype 0.4.2 提供 X11/XWayland XIM 和 Wayland input-method-v2 两条输入路径。按键在当前应用中组合，独立候选窗显示拼音、当前页和候选，确认后通过输入法协议提交文字。日常输入不需要打开独立演示面板。
