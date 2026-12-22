@@ -169,7 +169,7 @@ source = "git+https://github.com/LIghtJUNction/zinput.git#7b483052a19056568aa60a
 [[package]]
 name = "zmcpio"
 version = "0.5.4"
-source = "git+https://github.com/LIghtJUNction/zmcpio.git#d57fce535e9309e4454a353ac97548ffdf4d1e8d"
+source = "git+https://github.com/LIghtJUNction/zmcpio.git#d232200ab37fff6e2471a1e6eaf319b36d47c61c"
 dependencies = [
  "z64",
  "zcall",
@@ -215,7 +215,7 @@ dependencies = [
 [[package]]
 name = "zuse-computer"
 version = "0.9.2"
-source = "git+https://github.com/LIghtJUNction/zuse.git#2e793d80252885682a42780e986189925f91c126"
+source = "git+https://github.com/LIghtJUNction/zuse.git#4548d65d0a549111ae1beacf276b9546be502648"
 dependencies = [
  "sha1",
  "z64",
