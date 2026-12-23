@@ -24,3 +24,5 @@ Build with `cargo build --locked --no-default-features --features x11,wayland-po
 ```
 
 The test creates an isolated display with a fresh Xauthority cookie, a temporary home and no session bus. It places a normal entry and a synthetic masked entry in the same GTK3 window, starts with a composing ordinary field in manual mode, and changes focus before sending the delayed selection. It checks the mapped native popup and exact widget contents, then performs a fresh explicit selection on return. It also checks passthrough with a legacy configuration, policy readback on restart, and absence of learning files and popup-state output. The report contains the binary hash and check results. [Measured comparison](evidence/xim-purpose-20261121.json)
+
+The current Project Z cohort was rebuilt and verified again on an isolated XWayland session: [2026-12-24 current-head regression](evidence/xim-purpose-20261224.json). This record covers the stated transport behavior and the real focus-transition fixture, not undisclosed field changes.

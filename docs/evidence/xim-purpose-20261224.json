@@ -1,0 +1,28 @@
+{
+  "source_commit": "3fd5d98635658d79f42736d043aeec7ee22e103c",
+  "build": "cargo build --locked --no-default-features --features x11,wayland-popup --bin ztype",
+  "entry_point": "/usr/bin/python3 scripts/test_xim_purpose.py --binary <isolated-build>/ztype",
+  "fixture_scope": "isolated headless Sway/XWayland and GTK3 synthetic ordinary and masked fields; no real input data or primary session",
+  "unit_test_command": "cargo test --locked --no-default-features --features x11,wayland-popup --bin ztype",
+  "unit_tests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "result": {
+    "elf_sha256": "3d2738bc2710d768519d00663e5f08f5a4660b51acc70df8f9d2e5bdc514ef16",
+    "passthrough": {
+      "masked_literal": true,
+      "no_masked_candidate": true,
+      "history_directory_empty": true,
+      "no_popup_diagnostics": true,
+      "fresh_selection_tested": false
+    },
+    "manual": {
+      "masked_literal": true,
+      "no_masked_candidate": true,
+      "history_directory_empty": true,
+      "no_popup_diagnostics": true,
+      "fresh_selection_tested": true
+    }
+  }
+}
